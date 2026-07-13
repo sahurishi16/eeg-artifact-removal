@@ -85,17 +85,6 @@ benchmarking, since embedded chips are far less powerful.)*
 See `results/final_method_comparison.png` for a direct visual comparison of
 all methods on one contaminated epoch.
 
-## Relevance to wearable biosignal sensing
-
-While this project uses EEG (electrical brain activity) rather than the
-optical/blood-flow sensing used in devices like Temple, the core engineering
-challenges are shared across biosignal wearables: separating true
-physiological signal from motion, electrode/contact, and physiological noise
-(heartbeat, muscle activity) in a way that's both accurate and fast enough
-to run continuously on constrained hardware. The preprocessing pipeline here
-— filtering, artifact-component removal, learned denoising, real-time
-latency validation — reflects that general pattern.
-
 ## Project structure
 
 ```
